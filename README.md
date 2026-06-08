@@ -41,17 +41,15 @@ This project classifies weather types (Sunny, Cloudy, Rainy, Snowy) using three 
 ## 🔧 Installation
 ```bash
 pip install -r requirements.txt
-
----
+```
 
 ## 📊 How to Run
 Open the notebook in Jupyter/Google Colab/Kaggle
 
-Run all cells sequentially
+- Run all cells sequentially
 
-View results and visualizations
----
+- View results and visualizations
 
 ## 📈 Visualizations
-https://images/accuracy_comparison.png
-https://images/confusion_matrices.png
+- https://images/accuracy_comparison.png
+- https://images/confusion_matrices.png
